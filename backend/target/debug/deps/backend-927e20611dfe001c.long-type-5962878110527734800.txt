@@ -1,2 +1,0 @@
-fn(WebSocketUpgrade, Query<RoomParams>) -> impl Future<Output = impl IntoResponse> {ws_upgrade}
-fn(WebSocketUpgrade, Query<RoomParams>) -> impl Future<Output = impl IntoResponse> {ws_upgrade}: Handler<_, _>
