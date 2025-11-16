@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@layer components{
+  .header{
+    @apply text-amber-600 text-center
+  }
+}
