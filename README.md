@@ -45,4 +45,3 @@ Acknowledgements
 This repository is a learning project focusing on Rust async programming and using WebSockets to build a real-time chat flow.
 
 If you want me to: run the app, improve the frontend UX, or add tests/config for deployment — tell me which task to do next.
-# Chat-App
